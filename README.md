@@ -1,9 +1,7 @@
 # Hi, I'm Adnan 👋
 
 Computer Science student at **Riga Technical University (RTU)** | Riga, Latvia 🇱🇻  
-Interested in software engineering, game development, and building practical desktop & web applications.
-
----
+Interested in software engineering, game development, and building practical desktop and web applications.
 
 ### 🛠️ Tech Stack
 
@@ -18,17 +16,11 @@ Interested in software engineering, game development, and building practical des
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
 
----
+### 🚀 Focus Areas
 
-### 🚀 Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[AI-StoryGame](https://github.com/Adnan-Shahbazli/AI-StoryGame)** | Interactive browser-based narrative & mystery game with branching paths. | `JavaScript` `HTML` `CSS` |
-| **2D Action-Adventure** | Original 2D pixel-art game with class selection and custom combat mechanics. | `C#` `Game Design` |
-| **Desktop Utility** | Standalone desktop application for workflow automation and data handling. | `C#` / `C++` |
-
----
+* 🎮 **Game Development:** Creating 2D action-adventure and browser-based games
+* 💻 **Desktop Software:** Developing standalone programs and utilities
+* 🌐 **Web & Interactive Tools:** Building responsive interfaces and custom browser logic
 
 ### 📊 GitHub Stats
 
@@ -36,8 +28,6 @@ Interested in software engineering, game development, and building practical des
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adnan-Shahbazli&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnan-Shahbazli&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
----
 
 ### 📫 Connect
 
